@@ -1,0 +1,136 @@
+/* --- ANIMATION WORKSPACE --- */
+.animator-container {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    width: 100%;
+}
+
+.controls-bar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+    background-color: var(--bg-main);
+    padding: 16px;
+    border-radius: 12px;
+    border: 1px solid var(--border-color);
+}
+
+.controls-bar input {
+    padding: 10px 14px;
+    border-radius: 8px;
+    border: 1px solid var(--border-color);
+    background: #fff;
+    font-size: 14px;
+    width: 140px;
+}
+
+.controls-bar input:focus {
+    border-color: var(--primary-indigo);
+}
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 10px 16px;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 600;
+    transition: all 0.2s;
+}
+
+.btn-primary { background-color: var(--primary-indigo); color: #fff; }
+.btn-primary:hover { background-color: var(--primary-hover); }
+
+.btn-mint { background-color: var(--secondary-mint); color: #fff; }
+.btn-mint:hover { opacity: 0.9; }
+
+.btn-amber { background-color: var(--accent-amber); color: #fff; }
+.btn-amber:hover { opacity: 0.9; }
+
+.btn-outline {
+    background: transparent;
+    border: 1px solid var(--border-color);
+    color: var(--text-secondary);
+}
+.btn-outline:hover { background-color: var(--surface-hover); color: var(--text-primary); }
+
+/* --- VISUALIZATION STAGE --- */
+.stage-viewport {
+    min-height: 280px;
+    background-color: var(--bg-main);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    padding: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    overflow-x: auto;
+    gap: 12px;
+}
+
+/* --- LINKED LIST NODE VISUALS --- */
+.ll-wrapper {
+    display: flex;
+    align-items: center;
+    animation: popIn 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.ll-node {
+    display: flex;
+    border: 2px solid var(--primary-indigo);
+    border-radius: 8px;
+    background: #fff;
+    box-shadow: var(--shadow-sm);
+    overflow: hidden;
+}
+
+.ll-value {
+    padding: 12px 18px;
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--text-primary);
+    border-right: 1px solid var(--border-color);
+    min-width: 50px;
+    text-align: center;
+}
+
+.ll-pointer {
+    padding: 12px;
+    background-color: var(--primary-light);
+    color: var(--primary-indigo);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+}
+
+.ll-connector {
+    display: flex;
+    align-items: center;
+    padding: 0 8px;
+    color: var(--text-muted);
+    font-weight: 700;
+    font-size: 20px;
+}
+
+.ll-connector.doubly { color: var(--secondary-mint); }
+.ll-connector.circular { color: var(--accent-amber); }
+
+/* --- ANIMATIONS --- */
+@keyframes popIn {
+    0% { opacity: 0; transform: scale(0.5) translateY(-10px); }
+    100% { opacity: 1; transform: scale(1) translateY(0); }
+}
+
+@keyframes highlightNode {
+    0% { transform: scale(1); border-color: var(--accent-amber); }
+    50% { transform: scale(1.08); border-color: var(--accent-amber); background: var(--accent-light); }
+    100% { transform: scale(1); border-color: var(--primary-indigo); }
+}
+
+.highlight {
+    animation: highlightNode 0.5s ease-in-out;
+}

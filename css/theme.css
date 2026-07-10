@@ -1,0 +1,30 @@
+/* Ganti di dalam css/theme.css */
+:root {
+    /* Electric Harmony Palette */
+    --primary-indigo: #4F46E5;
+    --primary-hover: #4338CA;
+    --primary-light: #EEF2FF;
+    --secondary-mint: #059669;
+    --secondary-light: #D1FAE5;
+    --accent-amber: #D97706;
+    --accent-light: #FEF3C7;
+
+    /* Google Workspace Surface Neutrals */
+    --bg-main: #F1F5F9; /* Lebih gelap dikit biar card putihnya kontras */
+    --surface-card: #FFFFFF;
+    --surface-hover: #E2E8F0;
+    --border-color: #94A3B8; /* PERTEBAL: Garis batas abu gelap tajam */
+    
+    /* Typography Colors */
+    --text-primary: #0F172A;
+    --text-secondary: #334155;
+    --text-muted: #64748B;
+
+    /* Elevation & Shadows (PERTEBAL SECARA EKSTRIM UNTUK FOTO) */
+    --shadow-sm: 0 4px 12px rgba(0, 0, 0, 0.15), 0 0 1px rgba(0, 0, 0, 0.2);
+    --shadow-md: 0 10px 25px rgba(0, 0, 0, 0.25), 0 2px 6px rgba(0, 0, 0, 0.15);
+    
+    /* Layout Dimensions */
+    --sidebar-width: 260px;
+    --sidebar-collapsed-width: 72px;
+}
